@@ -10,7 +10,7 @@ To use Slate as a dependency you can find the artefact on our [public Maven repo
 ```gradle
 repositories {
     maven {
-        name = "Andante"
+        name = "Andante's Maven"
         url  = "https://maven.andante.dev/releases/"
     }
 }
