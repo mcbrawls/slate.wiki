@@ -24,3 +24,7 @@ dependencies {
 ```properties
 slate_version=1.0
 ```
+
+# Getting Started
+
+To get started, [go and create your first slate!](https://github.com/mcbrawls/slate/wiki/Creating-Your-First-Slate)
