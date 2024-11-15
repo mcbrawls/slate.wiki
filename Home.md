@@ -2,7 +2,7 @@ Welcome to the Slate wiki!
 
 # Usage
 
-Public builds of Noxesium can be found on the [Modrinth](https://modrinth.com/mod/slates) page.
+Public builds of Slate can be found on the [Modrinth](https://modrinth.com/mod/slates) page.
 
 To use Slate as a dependency you can find the artefact on our [public Maven repository](https://maven.andante.dev/#/releases/net/mcbrawls/slate).
 
