@@ -86,7 +86,7 @@ val slate = slate {
         this[4, 2] = tile(Items.STONE) {
             tooltip("Click Me!")
 
-            onGenericClick { _, _, context ->
+            onGenericClick { slate, tile, context ->
                 val player = context.player
                 player.sendMessage(Text.literal("Oh, you clicked me!"))
             }
